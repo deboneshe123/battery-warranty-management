@@ -1,0 +1,40 @@
+SUBMISSION NOTES
+
+Dashboard
+
+Open index.html directly in a modern browser. It is a self-contained
+HTML, CSS and JavaScript page and does not require a server or backend.
+
+The dashboard contains 15 fictional warranty claims. Search works on
+claim number and battery serial number. The status dropdown filters the
+register. A New claim can be moved to Inspection. An Inspection claim
+can then be Approved or Rejected. Summary cards and the active-case
+figure recalculate immediately after each action. Updated statuses are
+saved in the browser’s localStorage so they remain after a refresh in
+the same browser.
+
+The Reset / Clear site data option in the browser developer tools can be
+used to restore the original sample statuses (or clear the
+‘voltdesk-claims’ localStorage key).
+
+What I would add with more time
+
+1.  Connect the page to a secure API and a relational database so that
+    all authorized staff see the same up-to-date claim register.
+2.  Add authentication, role-based permissions and an audit trail
+    recording who changed a claim, when it changed and the reason for
+    the decision.
+3.  Add claim detail pages with uploaded invoices, purchase proof,
+    battery photographs, inspection reports and technician notes.
+4.  Add validation, duplicate-serial detection, warranty-period checks
+    and configurable decision rules.
+5.  Add pagination, date/model/city filters, CSV export, notifications
+    and operational charts for claim ageing and approval rates.
+6.  Add automated tests, accessibility checks, security review, backups
+    and deployment monitoring.
+
+Data note
+
+All 15 claims, serial numbers and customer locations in this demo are
+fictional sample data created for the task. No real customer information
+is included.
