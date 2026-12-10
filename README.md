@@ -1,6 +1,6 @@
 # Megamp Warranty Dashboard
 
-A simple battery warranty claim management dashboard built using **HTML, CSS and JavaScript**.
+A battery warranty claim management dashboard built using **HTML, CSS and JavaScript**.
 
 This project helps manage battery warranty claims by displaying claim details, tracking their status, and allowing users to update claims through different stages.
 
